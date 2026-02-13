@@ -1,0 +1,11 @@
+{
+  "id": "event-001",
+  "action": "transfer",
+  "actor": "agent-1",
+  "timestamp": "2026-02-13T10:30:00Z",
+  "riskScore": 45,
+  "metadata": {
+    "amount": 50000,
+    "destination": "external-account"
+  }
+}

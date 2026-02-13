@@ -1,0 +1,1 @@
+{"version":3,"file":"riskThreshold.rule.js","sourceRoot":"","sources":["../../../../packs/default/rules/riskThreshold.rule.ts"],"names":[],"mappings":";;AAEA,MAAM,iBAAiB,GAAe;IACpC,EAAE,EAAE,gBAAgB;IACpB,WAAW,EAAE,sCAAsC;IACnD,MAAM,EAAE,MAAM;IACd,SAAS,EAAE,EAAE;IACb,SAAS,EAAE;QACT,SAAS,EAAE,EAAE,GAAG,EAAE,EAAE,EAAE;KACvB;CACF,CAAC;AAEF,kBAAe,iBAAiB,CAAC"}

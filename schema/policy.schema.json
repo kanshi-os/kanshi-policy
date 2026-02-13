@@ -1,0 +1,31 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Policy Rule",
+  "type": "object",
+  "required": ["id", "description", "condition"],
+  "properties": {
+    "id": {
+      "type": "string",
+      "description": "Unique rule identifier"
+    },
+    "description": {
+      "type": "string",
+      "description": "Human-readable rule description"
+    },
+    "condition": {
+      "type": "object",
+      "description": "Rule evaluation condition"
+    },
+    "action": {
+      "type": "string",
+      "enum": ["allow", "warn", "deny"],
+      "description": "Policy action on match"
+    },
+    "riskScore": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 100,
+      "description": "Risk score assessment (0-100)"
+    }
+  }
+}

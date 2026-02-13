@@ -1,0 +1,1 @@
+{"version":3,"file":"highRiskDeny.rule.js","sourceRoot":"","sources":["../../../../packs/strict/rules/highRiskDeny.rule.ts"],"names":[],"mappings":";;AAEA,MAAM,gBAAgB,GAAe;IACnC,EAAE,EAAE,gBAAgB;IACpB,WAAW,EAAE,0CAA0C;IACvD,MAAM,EAAE,MAAM;IACd,SAAS,EAAE,GAAG;IACd,SAAS,EAAE;QACT,SAAS,EAAE,EAAE,GAAG,EAAE,EAAE,EAAE;KACvB;CACF,CAAC;AAEF,kBAAe,gBAAgB,CAAC"}

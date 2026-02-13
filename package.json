@@ -1,0 +1,33 @@
+{
+  "name": "@kanshi-os/policy",
+  "version": "0.1.0",
+  "description": "Policy packs and evaluation rules for the Kanshi control plane.",
+  "main": "dist/index.js",
+  "exports": {
+    ".": "./dist/index.js",
+    "./evaluate": "./dist/tooling/evaluate.js",
+    "./cli": "./dist/tooling/cli.js"
+  },
+  "bin": {
+    "kanshi-policy": "dist/tooling/cli.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "clean": "rm -rf dist"
+  },
+  "keywords": [
+    "kanshi",
+    "policy",
+    "rules",
+    "control-plane"
+  ],
+  "author": "Kanshi OS",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "typescript": "^5.0.0",
+    "vitest": "^1.0.0"
+  }
+}

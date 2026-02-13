@@ -1,0 +1,30 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Policy Result",
+  "type": "object",
+  "required": ["decision", "riskScore", "matchedRules"],
+  "properties": {
+    "decision": {
+      "type": "string",
+      "enum": ["allow", "warn", "deny"],
+      "description": "Final policy decision"
+    },
+    "riskScore": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 100,
+      "description": "Aggregated risk score"
+    },
+    "matchedRules": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "IDs of rules that matched"
+    },
+    "explanation": {
+      "type": "string",
+      "description": "Brief explanation of decision"
+    }
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Agent Event",
+  "type": "object",
+  "required": ["id", "action", "timestamp"],
+  "properties": {
+    "id": {
+      "type": "string",
+      "description": "Event identifier"
+    },
+    "action": {
+      "type": "string",
+      "description": "Action being performed"
+    },
+    "timestamp": {
+      "type": "string",
+      "format": "date-time",
+      "description": "Event timestamp"
+    },
+    "actor": {
+      "type": "string",
+      "description": "Actor performing the action"
+    },
+    "metadata": {
+      "type": "object",
+      "description": "Additional event metadata"
+    },
+    "riskScore": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 100,
+      "description": "Intrinsic risk score of the event"
+    }
+  }
+}

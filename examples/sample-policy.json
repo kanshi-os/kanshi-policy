@@ -1,0 +1,23 @@
+{
+  "id": "policy-default",
+  "pack": "default",
+  "rules": [
+    {
+      "id": "risk-threshold",
+      "description": "Deny if risk score exceeds 70",
+      "action": "deny",
+      "condition": {
+        "riskScore": { "gte": 70 }
+      }
+    },
+    {
+      "id": "transfer-warning",
+      "description": "Warn on high-value transfers",
+      "action": "warn",
+      "condition": {
+        "action": "transfer",
+        "metadata": { "amount": { "gt": 40000 } }
+      }
+    }
+  ]
+}
